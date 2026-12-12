@@ -1,8 +1,10 @@
-# Understanding cryptocurrency transactions with network motifs
+# Stablecoin transfers | Temporal motifs around the UST depeg
 
-Temporal network-motif analysis of Ethereum stablecoin transfers (USDT · USDC · DAI · UST · LUNA), including the May-2022 UST/LUNA collapse window. Raphtory temporal graphs → 3-node temporal motifs at 1h / 1d → timestamp-permutation null model → centrality, role classification and anomaly detection (DBSCAN · Isolation Forest).
+Which transfer patterns depend on the order of events? This undergraduate research project compares three-node motifs in hourly and daily windows against a timestamp-shuffled control around May 2022.
 
-对稳定币以太坊转账做时序网络 motif 研究（含 2022 年 5 月 UST/LUNA 崩盘窗口）：时序图 → 三节点 motif → 随机零模型 → 中心性、角色分类与异常检测。Observed motif heatmaps sit next to the null-model heatmaps, so the collapse window can be read against a timestamp-shuffled baseline.
+Ethereum transfer data become temporal graphs in Raphtory. Compare the observed and shuffled heatmaps first, then explore the centrality, role classification and anomaly-detection modules.
+
+这项本科研究把转账发生的先后次序作为变量。先比较真实记录与随机打乱时间戳后的结构分布，再观察稳定币失锚前后的变化。
 
 **Pipeline modules live in the `.py` files. Figures for the May 2022 UST/LUNA window are the USDT, USDC, DAI, UST, and LUNA heatmaps plus `motif_heatmap_null_model.png`.**
 
